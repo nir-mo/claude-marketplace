@@ -1,7 +1,9 @@
 {
   "name": "nir-mo-plugins",
   "description": "nir-mo's Claude Code plugins and skills",
-  "owner": { "name": "nir-mo" },
+  "owner": {
+    "name": "nir-mo"
+  },
   "plugins": [
     {
       "name": "hahishook-shopping",
@@ -17,6 +19,14 @@
       "source": {
         "source": "github",
         "repo": "nir-mo/shopping-list"
+      }
+    },
+    {
+      "name": "socrates",
+      "description": "Teach the user any subject through Socratic questioning — one probing question per turn, reasoning judged, contradictions surfaced via elenchus.",
+      "source": {
+        "source": "github",
+        "repo": "nir-mo/socrates"
       }
     }
   ]

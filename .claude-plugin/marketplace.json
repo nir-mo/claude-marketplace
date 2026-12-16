@@ -22,6 +22,14 @@
       }
     },
     {
+      "name": "kvish6-tolls",
+      "description": "Check Kvish 6 (Israel's Highway 6 toll road) for unpaid toll invoices — read-only lookup by ID + vehicle plate; paying stays in the browser.",
+      "source": {
+        "source": "github",
+        "repo": "nir-mo/kvish6-tolls"
+      }
+    },
+    {
       "name": "socrates",
       "description": "Teach the user any subject through Socratic questioning — one probing question per turn, reasoning judged, contradictions surfaced via elenchus.",
       "source": {

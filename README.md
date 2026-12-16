@@ -14,6 +14,7 @@ claude plugin install hahishook-shopping@nir-mo-plugins
 | Plugin | What it does |
 |---|---|
 | [hahishook-shopping](https://github.com/nir-mo/hahishook-shopping) | Weekly grocery cart on hahishook.com — search, conversational list, cart handoff (never automates payment). |
+| [kvish6-tolls](https://github.com/nir-mo/kvish6-tolls) | Check Kvish 6 (Israel's Highway 6 toll road) for unpaid toll invoices — read-only; paying stays in the browser. |
 
 This marketplace is also the skill manifest for my self-hosted NanoClaw WhatsApp
 bot: its `ops/install-marketplace-skills.sh` reads `marketplace.json` and installs
